@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Earn & Learn admin dashboard">
+    <title>Dashboard | Earn & Learn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+  
+    <aside id="sidebar" class="sidebar">
+
+        <div class="sidebar-top">
+            <a href="dashboard.html" class="brand">
+                <img src="bag.png" alt="" class="brand-logo" width="40" height="40">
+                <span class="brand-name">Earn & Learn</span>
+            </a>
+            
+            <button type="button" class="sidebar-close" aria-label="Close menu" aria-controls="sidebar">
+                <span class="icon icon-close" aria-hidden="true"></span>
+            </button>
+        </div>
+
+        <nav aria-labelledby="nav-label">
+            <p id="nav-label" class="nav-label">Administration</p>
+            <ul class="nav-list">
+            
+                <li>
+                    <a href="dashboard.html" aria-current="page">
+                        <span class="icon icon-home" aria-hidden="true"></span>
+                        Dashboard
+                    </a>
+                </li>
+                <li>
+                    <a href="user-management.html">
+                        <span class="icon icon-users" aria-hidden="true"></span>
+                        User Management
+                    </a>
+                </li>
+                <li>
+                    <a href="ptj-management.html">
+                        <span class="icon icon-building" aria-hidden="true"></span>
+                        PTJ Management
+                    </a>
+                </li>
+                <li>
+                    <a href="job-monitoring.html">
+                        <span class="icon icon-briefcase" aria-hidden="true"></span>
+                        Job Monitoring
+                    </a>
+                </li>
+                <li>
+                    <a href="application-monitoring.html">
+                        <span class="icon icon-document" aria-hidden="true"></span>
+                        Application Monitoring
+                    </a>
+                </li>
+                <li>
+                    <a href="reports.html">
+                        <span class="icon icon-chart" aria-hidden="true"></span>
+                        Reports & Statistics
+                    </a>
+                </li>
+                <li>
+                    <a href="notifications.html">
+                        <span class="icon icon-bell" aria-hidden="true"></span>
+                        Notifications
+                        <span class="badge">1<span class="visually-hidden"> unread</span></span>
+                    </a>
+                </li>
+                <li>
+                    <a href="profile.html">
+                        <span class="icon icon-user" aria-hidden="true"></span>
+                        Admin Profile
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="login.html" class="logout-link">
+                <span class="icon icon-logout" aria-hidden="true"></span>
+                Log out
+            </a>
+            <p class="version">Earn & Learn </p>
+        </div>
+
+    </aside>
+
+    
+    <div class="page">
+
+        
+        <header class="topbar">
+            
+            <button type="button" class="menu-btn" aria-label="Open menu" aria-controls="sidebar" aria-expanded="false">
+                <span class="icon icon-menu" aria-hidden="true"></span>
+            </button>
+
+            <div class="topbar-actions">
+                <a href="notifications.html" class="icon-btn" aria-label="Notifications">
+                    <span class="icon icon-bell" aria-hidden="true"></span>
+                    <span class="badge">1<span class="visually-hidden"> unread</span></span>
+                </a>
+                <a href="profile.html" class="avatar" aria-label="Admin profile">SH</a>
+            </div>
+        </header>
+
+       
+        <main id="main">
+
+            <header class="page-header">
+                <p class="eyebrow">HEPA Administration</p>
+                <h1>System overview</h1>
+                <p>Monitor activity across the EARN & LEARN platform.</p>
+
+                <div class="month-picker">
+                    <label for="month" class="visually-hidden">Month</label>
+                    <input type="month" id="month" name="month" value="2025-05">
+                </div>
+            </header>
+
+            
+            <section aria-labelledby="stats-heading">
+                <h2 id="stats-heading" class="visually-hidden">Key figures</h2>
+                <ul class="stat-cards">
+                    <li class="stat-card">
+                        <span class="icon icon-users" aria-hidden="true"></span>
+                        <p class="stat-label">Registered students</p>
+                        <p class="stat-value">1,248</p>
+                    </li>
+                    <li class="stat-card">
+                        <span class="icon icon-building" aria-hidden="true"></span>
+                        <p class="stat-label">PTJ representatives</p>
+                        <p class="stat-value">18</p>
+                    </li>
+                    <li class="stat-card">
+                        <span class="icon icon-briefcase" aria-hidden="true"></span>
+                        <p class="stat-label">Job advertisements</p>
+                        <p class="stat-value">4</p>
+                    </li>
+                    <li class="stat-card">
+                        <span class="icon icon-document" aria-hidden="true"></span>
+                        <p class="stat-label">Total applications</p>
+                        <p class="stat-value">3</p>
+                    </li>
+                </ul>
+            </section>
+
+            
+            <section aria-labelledby="counts-heading">
+                <h2 id="counts-heading" class="visually-hidden">Current counts</h2>
+                <ul class="count-list">
+                    <li>
+                        <span class="marker marker-green" aria-hidden="true"></span>
+                        <p class="count-label">Active jobs</p>
+                        <p class="count-value">3</p>
+                    </li>
+                    <li>
+                        <span class="marker marker-amber" aria-hidden="true"></span>
+                        <p class="count-label">Pending applications</p>
+                        <p class="count-value">2</p>
+                    </li>
+                    <li>
+                        <span class="marker marker-green" aria-hidden="true"></span>
+                        <p class="count-label">Approved applications</p>
+                        <p class="count-value">1</p>
+                    </li>
+                </ul>
+            </section>
+
+            
+            <section class="card" aria-labelledby="status-heading">
+                <h2 id="status-heading">Applications by status</h2>
+                <p>Current platform-wide distribution</p>
+
+                <ul class="status-list">
+                    <li>
+                        <label for="bar-pending">Pending</label>
+                        <progress id="bar-pending" max="3" value="2">2</progress>
+                        <span class="status-count">2</span>
+                    </li>
+                    <li>
+                        <label for="bar-approved">Approved</label>
+                        <progress id="bar-approved" max="3" value="1">1</progress>
+                        <span class="status-count">1</span>
+                    </li>
+                    <li>
+                        <label for="bar-rejected">Rejected</label>
+                        <progress id="bar-rejected" max="3" value="0">0</progress>
+                        <span class="status-count">0</span>
+                    </li>
+                </ul>
+            </section>
+
+            
+            <section class="card" aria-labelledby="activity-heading">
+                <h2 id="activity-heading">Platform activity</h2>
+                <p>Latest system events</p>
+
+                <ul class="activity-list">
+                    <li>
+                        <span class="icon icon-bell" aria-hidden="true"></span>
+                        <div>
+                            <h3>New job advertisement</h3>
+                            <p>Pusat Sukan UTeM published Event Support Crew.</p>
+                            <p class="activity-time">Yesterday</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span class="icon icon-bell" aria-hidden="true"></span>
+                        <div>
+                            <h3>System update completed</h3>
+                            <p>The student account directory was synchronised successfully.</p>
+                            <p class="activity-time"><time datetime="2025-05-22">22 May 2025</time></p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+        </main>
+    </div>
+
+    
+    <button type="button" class="help-btn" aria-label="Help">?</button>
+
+    
+</body>
+</html>
