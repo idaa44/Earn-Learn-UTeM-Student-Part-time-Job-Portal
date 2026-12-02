@@ -1,0 +1,17 @@
+# Environment & sensitive config
+.env
+.env.*
+!.env.example
+config/secrets.php
+
+# Dependencies
+vendor/
+node_modules/
+
+# OS & editor temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+.vscode/
+.idea/
